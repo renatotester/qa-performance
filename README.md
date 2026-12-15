@@ -2,6 +2,12 @@
 
 [![Performance](https://github.com/renatotester/qa-performance/actions/workflows/performance.yml/badge.svg)](https://github.com/renatotester/qa-performance/actions/workflows/performance.yml)
 
+> **Portfólio QA · Projeto 4 de 5** · [ver todos](https://github.com/renatotester)
+>
+> **Nome:** Testes de performance (Core Web Vitals)  
+> **Função:** Medir a velocidade dos apps no computador e no celular 4G, e reprovar qualquer mudança que deixe o site lento.  
+> **Habilidades:** Core Web Vitals · orçamento de performance · simulação de rede e CPU · detecção de regressão · CI
+
 Mede **LCP, FCP, CLS, INP e TTFB** dos meus apps no **desktop e no celular 4G** e reprova o teste quando uma métrica estoura o **orçamento de performance**.
 
 **[▶ Abrir o painel de performance](https://renatotester.github.io/qa-performance/)**: gráfico, tabelas com as faixas do Google e o relatório completo do Playwright.
